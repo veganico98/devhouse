@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  /* Use Poppins as the default sans font */
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --default-font-family: var(--font-sans);
+}
